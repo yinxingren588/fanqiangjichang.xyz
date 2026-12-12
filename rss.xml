@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+  <channel>
+    <title>翻墙机场导航 (fanqiangjichang.xyz)</title>
+    <link>https://fanqiangjichang.xyz/</link>
+    <description>2027 优质翻墙机场推荐、IEPL/IPLC 专线实测与科学上网技术专栏</description>
+    <language>zh-CN</language>
+    <lastBuildDate>Sat, 12 Dec 2026 18:50:00 +0800</lastBuildDate>
+    <item>
+      <title>2027 翻墙机场线路深度解析：IEPL、IPLC 与普通中转怎么选</title>
+      <link>https://fanqiangjichang.xyz/articles/iplc-iepl-guide.html</link>
+      <description>从底层路由、晚高峰丢包率到抗封锁能力，一文读懂翻墙机场线路差异。</description>
+    </item>
+    <item>
+      <title>新手必看：翻墙机场订阅链接导入与 DNS 防泄漏配置教程</title>
+      <link>https://fanqiangjichang.xyz/articles/client-setup-guide.html</link>
+      <description>Clash Verge Rev 与 Shadowrocket 导入订阅及 Fake-IP 防泄漏设置。</description>
+    </item>
+    <item>
+      <title>ChatGPT / Claude 专用翻墙机场推荐：如何避开封号与人机验证</title>
+      <link>https://fanqiangjichang.xyz/articles/ai-chatgpt-airport.html</link>
+      <description>如何通过原生双 ISP 节点避开 OpenAI 与 Claude 的封号及人机验证。</description>
+    </item>
+  </channel>
+</rss>
