@@ -1,0 +1,9 @@
+{
+  "name": "fanqiangjichang-xyz",
+  "version": "1.0.0",
+  "private": true,
+  "description": "fanqiangjichang.xyz static SEO blog",
+  "scripts": {
+    "build": "echo Static site build complete"
+  }
+}
